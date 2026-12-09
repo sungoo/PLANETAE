@@ -1,0 +1,172 @@
+﻿title: Stella_greet
+---
+스텔라: 끙.... 
+스텔라: 끄으으응....
+<<description_cue 유저의 시선이 왼쪽으로 돌아간다.>>
+<<divider 스텔라 등장>>
+System: 스텔라 등장 컷씬 시작
+스텔라: 유저 뷰 카메라가 골목 구석에 철푸덕 양반 다리로 앉아 있는 스텔라를 줌인한다. 
+스텔라: 아이 참....
+<<description_cue 풀 죽은 모양새로, 캠코더를 달칵거리고 있는 스텔라.>>
+<<description_cue 유저의 시선을 느꼈는지 고개를 들고 곧 눈이 마주친다. 활달해 보이는 지유옴.>>
+스텔라: 당신!
+Player: ?!
+<<description_cue 움찔>>
+스텔라: 앗, 도망가지 말아요! 안 해쳐요!
+<<description_cue 스텔라가 얼른 한 손엔 캠코더, 한 손엔 어설프게 생긴 드라이버를 든 양 손을 들어보인다. 귀여운 인상을 주는 지유옴.>>
+System: 컷씬 종료
+Player: ......
+-> 제가 외지인이긴 한데, 캠코더랑 캐스터 건을 구분 못할 정도로 백치는 아닙니다.
+    <<set $affinity_stella += 1>>
+    스텔라: ...
+    <<description_cue 잠깐 멍한 표정을 지었던 스텔라가 깔깔 웃는다.>>
+    스텔라: 당신 골때리는 사람이네!
+    <<jump Stella_Info>>
+-> ... 당연히 구식 캠코더랑 장난감 같은 드라이버로 저를 공격하진 못하겠죠.
+    <<set $affinity_stella -= 1>>
+    스텔라: ...
+    <<description_cue 흥이 죽은 듯 심드렁하게 손을 내린다.>>
+    스텔라: 알면 됐어!
+    <<jump Stella_Info>>
+-> ... 그런데 무슨 용건이라도?
+    스텔라: 에이, 좀 더 놀라주면 안돼?
+    <<jump Stella_Info>>
+===
+
+title: Stella_Info
+---
+스텔라: 당신도 외지인인 것 같은데, 여기 지리를 잘 아나봐?
+스텔라: ... 그, 혹시 나 알아보나?
+Player: 네? ..혹시 우리 구면이었던가요?
+스텔라: ...
+스텔라: 모른다고 말을 해.
+스텔라: 그래, 소개부터 하지.
+스텔라: 나는 유니튜브 브이로거야! 이름은 스텔라.
+Player: 유니튜브....
+Narration: 이 은하계에서 유행하는 체험형 유저 제작 콘텐츠 플랫폼인 듯 합니다.
+Narration: (당신이 시청한 적 없는.)
+-> (난감한 얼굴로 미안한 티를 낸다.)
+    <<set $affinity_stella += 1>>
+    스텔라: 에이~
+    <<description_cue 손을 휘저으며 킬킬 웃는다.>>
+    <<jump gongtongd>>
+-> 그, 유명한 스트리머들이라면 좀 들어봤는데....
+    <<set $affinity_stella -= 1>>
+    스텔라: ... 내가 안 유명하단 소리야? 기준이 높네~
+    <<jump gongtongd>>
+===
+
+title: gongtongd
+---
+스텔라: 날 알든 모르든, 좀 도와주는 건 가능할 것 같은데.
+Player: ?
+<<description_cue 유저 아이콘(아바타?) 위로 물음표가 뜬다.>>
+스텔라: 이거 봐.
+<<description_cue 캠코더와 어설픈 드라이버를 흔들어 보인다.>>
+스텔라: 이 캠코더는 좀 구식이지만, 원랜 잘 돌아갔는데....
+스텔라: 워프를 넘어오는 길에 무슨 영향을 받았는지 갑자기 먹통이 됐어.
+Narration: 곰곰히 생각해 봅니다.
+Player: 마지막으로 들른 곳이 어디죠?
+스텔라: 호루투스... 식물이 많은....
+스텔라: 아!
+스텔라: 그 영향인가?
+<<description_cue 시무룩하게 고개를 숙인다.>>
+Player: 식물이 많은 행성이라면, 기본 습도도 아날로그 기계한테 친절하지 않죠.
+스텔라: 이 근방은 물자 유통이 적어서 신식 캠코더는 엄청 비쌀 텐데... 그런 예산은 없어.
+Narration: 당신은 슬쩍 그녀의 캠코더를 들여다봅니다.
+Narration: 구형이긴 하지만 조립식이니, 어쩌면....
+Player: 제가 수리상에서 일을 하는데,
+-> 안내해드릴까요?
+    <<jump gongtonge>>
+-> 저희 사장님이라면 뭔가 알고 계실지도....
+    <<jump gongtonge>>
+===
+
+title: gongtonge
+---
+스텔라: !!
+<<description_cue 스텔라의 고개가 번쩍 들리며 아이콘 위로 느낌표가 뜬다.>>
+스텔라: 역시 당신이 날 도와줄 수 있을 줄 알았어!
+스텔라: 내가 감이 좋거든.
+Player: 하하....
+<<description_cue 식은땀을 흘리며 어색하게 웃는 것처럼 보이는 스탠드>>
+Player: 그럼 이쪽으로....
+System: 화면 블랙 아웃. 다음 챕터로.
+System: 화면 밝아지며 가게 기본 UI.
+사장님: 음?
+<<description_cue 부서진 내부 천장을 보던 사장님이 유저(와 스텔라) 방향을 바라본다.>>
+사장님: 오호라.
+<<description_cue 킬킬 웃는다.>>
+사장님: 나가자 마자 손님을 유인해오다니, 영 쓸모없는 녀석은 아니군.
+Player: 아, 우연히....
+<<description_cue 뒤통수를 벅벅 긁는다.>>
+스텔라: 아저씨가 여기 사장님?
+<<description_cue 불쑥 끼어드는 느낌으로.>>
+사장님: 그렇다만,
+<<description_cue 유저쪽을 힐끗인다.>>
+사장님: 실무는 우리 직원이 봐줄 거다.
+Player: ?!
+<<description_cue 스텔라가 유저 쪽으로 돌아선다.>>
+스텔라: 잘 부탁해!
+<<description_cue 생글생글 웃는 스텔라.>>
+Player: ......
+<<description_cue 슬쩍 사장님을 쳐다본다.>>
+사장님: ?
+<<description_cue 천연덕스럽게 유저를 바라보는 사장님.>>
+Player: 그...
+-> 열심히 해볼게요....
+    <<set $affinity_boss += 1>>
+    사장님: 큼, 큼.
+    <<description_cue 웃음을 참는 얼굴을 짓곤 무너진 가게 천장으로 다시 시선을 돌린다.>>
+    스텔라: 그래주면 고맙지!
+    <<description_cue 생글생글 웃으며 캠코더와 배터리를 내민다.>>
+    <<jump peojeuljinhaeng>>
+-> 별로 배운 건 없지만....
+    <<set $affinity_boss -= 1>>
+    <<set $affinity_stella -= 1>>
+    사장님: 쯧.
+    <<description_cue 혀를 짧게 차고는 다시 무너진 가게 천장으로 시선을 돌린다.>>
+    스텔라: ... 뭐, 그래도 방법이 없으니까.
+    <<description_cue 찝찝한 표정을 짓고는 카메라와 배터리를 내민다.>>
+    <<jump peojeuljinhaeng>>
+===
+
+title: peojeuljinhaeng
+---
+Narration: 알 수 없는 씨앗이 뿌리를 내렸다....
+Narration: 스텔라도 뭔지 모르는 것이라고 한다.
+Narration: 그렇다면 일단 수집해둘까.
+System: '도감' 기능 해금. 미확인 생물체 (발아된 씨 실루엣) 획득.
+System: 퍼즐 진행 완료
+Player: 저...
+<<description_cue 유저가 느긋하게 가게를 구경중이던 스텔라를 부른다. 캠코더를 내밀며.>>
+스텔라: 우와!
+<<description_cue 캠코더를 받아든다.>>
+스텔라: 감쪽같이 고쳐줬네!
+스텔라: 정말 고마워!
+<<description_cue 아주 기쁘게 웃는다. (아주 사랑스러운 느낌)>>
+Player: 아뇨, 뭐.... 제 할 일을 한 거고.
+<<description_cue 뒤통수를 벅벅 긁는다.>>
+스텔라: 계산해야겠지?
+<<if $affinity_stella>=1>>
+    System: HUD의 보유자금이 올라간다. 기존 3,000 ore + 12,000 ore = 15,000
+    Player: !
+    Player: 이렇게 많이...?
+    스텔라: 친절하게 안내해준 팁까지 포함이라고 칠게!
+    <<description_cue 헤헤 웃는다>>
+    <<jump gongtongf>>
+<<elseif $affinity_stella==0>>
+    System: HUD의 보유자금이 올라간다. 기존 3,000 ore + 10,000 ore = 13,000
+    Narration: 직접 받아온 의뢰에 수수료를 떼이지 않으니 그럭저럭 괜찮은 금액입니다.
+    Player: 감사합니다.
+    스텔라: 이 정도로 뭘.
+    <<jump gongtongf>>
+<<elseif $affinity_stella<0>>
+    System: HUD의 보유자금이 올라간다. 기존 3,000 ore + 8,000 ore = 11,000
+    Narration: 이 정도면 사장님의 수주를 받는 것보단 조금 낫군요.
+    Player: 고마워요.
+    스텔라: 덕분에 살았어.
+    <<description_cue 캠코더를 들여다보느라 정신 없는듯.>>
+    <<jump gongtongf>>
+<<endif>>
+===

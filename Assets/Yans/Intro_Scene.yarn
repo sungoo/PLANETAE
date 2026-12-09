@@ -1,0 +1,68 @@
+title: Start_Intro
+---
+<<declare $affinity_boss = 0>>
+
+<<AutoSpeakerChange false>>
+<<ChangeBG "플라네타에 은하">>
+<<Fade_In 1.0>>
+<<description_cue 플라네타에 은하계에 도착>>
+<<Play 1>>
+<<wait 4>>
+<<description_cue 워프 안정성 : 양호>>
+<<Play 1>>
+<<wait 4>>
+<<description_cue 지금 플라네타에 은하계의 중심 행성 포디나 로 워프할까요?>>
+<<Play 1>>
+<<wait 4>>
+<<AutoSpeakerChange true>>
+Player: 드디어 진입이네....
+<<AutoSpeakerChange false>>
+<<description_cue 워프 발동 준비. 자리에서 움직이지 마십시오.>>
+<<Play 2>>
+<<wait 5.5>>
+<<description_cue 워프 안정성 : 불안정>>
+<<ChangePose 1>>
+<<AutoSpeakerChange true>>
+Player: ?!
+<<AutoSpeakerChange false>>
+<<ChangeBG "워프 오류">>
+<<Play 0>>
+<<wait 1>>
+Player: '젠장, 말로만 듣던 워프 비상 이탈을 하필 연구하러 와서 겪다니...!'
+<<Fade_Out 0.8>>
+<<wait 1>>
+<<divider 루스 도착>>
+<<ChangeBG "가게 추락">>
+Narration: 쾅!!
+<<wait 2>>
+Player: 콜록, 콜록...
+<<Fade_In 0.4>>
+<<Play 3>>
+<<wait 14>>
+<<description_cue 유저 시점이 깜빡이며 흔들린다. 낯선 쓰레기 잔해가 보인다.>>
+<<description_cue 유저가 타고온 선체가 작은 가게 지붕에 처박혀 있다. 선체 앞창이 깨져있고 조종석 에어백이 부풀어 유저가 튕겨 떨어졌음을 짐작할 수 있다.>>
+<<description_cue HUD(헤드업디스플레이)에 시스템 팝업: 번역 프로그램 로딩중.... (44%/100%)>>
+Narration: (부스럭)
+Narration: 사장님이 천천히 지붕이 반파된 가게에서 걸어나온다.
+<<ChangePose 0>>
+<<AutoSpeakerChange true>>
+사장님: (유저는 보지도 않은 채 반파된 지붕을 올려다본다.)
+사장님: 젠장, 또? 한동안 조용하다 했지.
+Narration: 시스템 팝업이 뜬다. '번역 프로그램 로딩 완료'
+<<description_cue HUD 화면이 전부 정렬되며 읽을 수 있게된다. 현재 위치: 플라네타에 은하계 - 위성 루스. 상세 설명: 플라네타에 은하계의 변방 구역으로 최외곽 지역입니다. (....) 논문 D-Day: 22일>>
+Narration: 게임 타이틀 등장
+Narration: 타이틀 fade out 후 유저 조작 가능해짐
+Player: 저...
+-> 저기요?
+    <<set $affinity_boss -= 1>>
+    사장님: 뭐야.
+    <<description_cue 유저를 돌아본다.>>
+    사장님: 조종사가 살아있었어?
+-> 죄송합니다... 워프 비상 오류가 날 줄 몰랐어요.
+    <<set $affinity_boss += 1>>
+    사장님: 음?
+    <<description_cue 유저를 돌아본다.>>
+    사장님: 운이 좋군, 선체가 저 모양인데 살아남다니.
+    --
+<<BGoff true>>
+===

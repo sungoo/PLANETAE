@@ -14,5 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Character
   characterName: Player
   characterBody:
-  - {fileID: 2800000, guid: f0a189bb2e2c77a40b30ff55984b67d2, type: 3}
-  characterFace: []
+  - {fileID: 2800000, guid: 9af635f9337bf46429fba1cba6338a35, type: 3}
+  - {fileID: 2800000, guid: 7411e11510b4a8443ae8190a28af1978, type: 3}
+  - {fileID: 2800000, guid: f41714f87b2f101419e3ac69ed1862f4, type: 3}
+  - {fileID: 2800000, guid: 2bcacd9c1fd7e75489a9cbb941ef4c0d, type: 3}
+  - {fileID: 2800000, guid: 62ab6daa4670d4040ae86e5e15b877aa, type: 3}
+  - {fileID: 2800000, guid: a78e759e13cea8a49bfbd0e1e1889d3e, type: 3}
+  characterFace:
+  - {fileID: 0}

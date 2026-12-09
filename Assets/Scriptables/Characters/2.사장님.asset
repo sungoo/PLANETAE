@@ -15,4 +15,5 @@ MonoBehaviour:
   characterName: "\uC0AC\uC7A5\uB2D8"
   characterBody:
   - {fileID: 2800000, guid: 257b7104794149d48a327c09e7af1a50, type: 3}
-  characterFace: []
+  characterFace:
+  - {fileID: 0}

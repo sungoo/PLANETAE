@@ -15,4 +15,5 @@ MonoBehaviour:
   characterName: No Character
   characterBody:
   - {fileID: 2800000, guid: 8edf6fe607b534d4ba5589c23e2f9cef, type: 3}
-  characterFace: []
+  characterFace:
+  - {fileID: 0}

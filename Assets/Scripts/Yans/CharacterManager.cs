@@ -14,7 +14,10 @@ public class CharacterManager : MonoBehaviour
 
     [SerializeField] private LinePresenter linePresenter;
 
-    private string lastSpeaker;
+    private string lastSpeaker = "";
+
+    private int ShowFaceNum = 0;
+    private int ShowBodyNum = 0;
 
     private bool autoCharacterStanding = true;
 
@@ -25,31 +28,33 @@ public class CharacterManager : MonoBehaviour
         if (speakerName == null || characterBodyStanding == null)
             return;
 
-        if (speakerName.text == lastSpeaker)
-            return;
-
         if(speakerName.text == "Narration")
         {
             //HideSpeakerName();
-            characterBodyStanding.gameObject.SetActive(false);
+            ChSpriteActive(false);
         }
         //else
             //ShowSpeakerName();
 
-        //텍스트에 적힌 이름이 달라짐
         lastSpeaker = speakerName.text;
         Debug.Log("last speaker : "+lastSpeaker);
         foreach (var ch in Characters)
         {
             if (ch.characterName == lastSpeaker)
             {
-                characterBodyStanding.texture = ch.GetBodySprite(0);
-                characterBodyStanding.gameObject.SetActive(true);
+                var h_sprite = ch.GetFaceSprite(ShowFaceNum);
+                var b_sprite = ch.GetBodySprite(ShowBodyNum);
+                //현재 표시중인 스프라이트와 불러온 스프라이트가 다르면 바꾼다.
+                if (characterFaceStanding.texture != h_sprite)
+                    characterFaceStanding.texture = h_sprite;
+                if(characterBodyStanding.texture != b_sprite)
+                    characterBodyStanding.texture = b_sprite;
+                ChSpriteActive(true);
                 return;
             }
         }
         //스프라이트가 결국 없음 => 숨김
-        characterBodyStanding.gameObject.SetActive(false);
+        ChSpriteActive(false);
     }
 
     public void HideSpeakerName()
@@ -68,5 +73,20 @@ public class CharacterManager : MonoBehaviour
     {
         autoCharacterStanding = istrue;
         characterBodyStanding.gameObject.SetActive(istrue);
+    }
+
+    private void ChSpriteActive(bool istrue)
+    {
+        characterFaceStanding.gameObject.SetActive(istrue);
+        characterBodyStanding.gameObject.SetActive(istrue);
+        //캐릭터 보여주기 숫자가 0이면 Face 숨김.(0번 Face는 앞으로 모두 none으로 비워둘것)
+        if(ShowFaceNum == 0)
+            characterFaceStanding.gameObject.SetActive(false);
+    }
+
+    public void PoseChange(int num)
+    {
+        ShowFaceNum = 0;
+        ShowBodyNum = num;
     }
 }

@@ -18,6 +18,8 @@ public class Character : ScriptableObject
     [SerializeField] private Texture2D[] characterBody;
     [SerializeField] private Texture2D[] characterFace;
 
-    public Texture2D GetBodySprite(int index) {  return characterBody[index]; }
-    public Texture2D GetFaceSprite(Feel feel) { return characterFace[(int)feel]; }
+    public Texture2D GetBodySprite(int index) { return characterBody[index]; }
+    public Texture2D GetFaceSprite(int index) { return characterFace[index]; }
+    public bool IsBody(int index) {return characterBody[index] != null;}
+    public bool IsFace(int index) {return characterFace[index] != null;}
 }

@@ -53,6 +53,18 @@ public class CanvasManager : MonoBehaviour
             "AutoSpeakerChange",
             SetAutoChChange
         );
+        DialogueRunner.AddCommandHandler<int>(
+            "ChangeFace",
+            FaceChange
+        );
+        DialogueRunner.AddCommandHandler<int>(
+            "ChangeBody",
+            BodyChange
+            );
+        DialogueRunner.AddCommandHandler<int>(
+            "ChangePose",
+            PoseChange
+            );
         //Event
         DialogueRunner.AddCommandHandler(
             "LookUp",
@@ -102,7 +114,7 @@ public class CanvasManager : MonoBehaviour
     {
         LinePresenter.autoAdvance = isON;
     }
-    public void Gabble(bool isOn)
+    public void Gabble(bool isOn)//말 빠르게 하기
     {
         if (isOn)
         {
@@ -121,6 +133,19 @@ public class CanvasManager : MonoBehaviour
     public void SetAutoChChange(bool isOn)
     {
         CharacterManager.AutoSpeakerChange(isOn);
+    }
+
+    public void FaceChange(int num)
+    {
+
+    }
+    public void BodyChange(int num)
+    {
+
+    }
+    public void PoseChange(int num)
+    {
+        CharacterManager.PoseChange(num);
     }
 
     // Events

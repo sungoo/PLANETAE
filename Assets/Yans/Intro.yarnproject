@@ -1,13 +1,33 @@
 {
   "projectFileVersion": 4,
   "sourceFiles": [
-    "all_sheets.yarn"
+    "Intro_Scene.yarn"
   ],
-  "excludeFiles": [
-    "**/*~/*",
-    "./Samples/Yarn Spinner*/*"
-  ],
+  "excludeFiles": [],
   "localisation": {},
   "baseLanguage": "ko",
-  "compilerOptions": {}
+  "compilerOptions": {},
+  "editorOptions": {
+    "yarnScriptEditor": {
+      "characters": [
+        {
+          "name": "\uC0AC\uC7A5\uB2D8",
+          "colour": "#8c5f12"
+        },
+        {
+          "name": "\uC2A4\uD154\uB77C",
+          "colour": "#9425d0"
+        },
+        {
+          "name": "Player",
+          "colour": "#0920c8"
+        }
+      ],
+      "startNode": "Start_Intro"
+    }
+  },
+  "projectName": "Intro",
+  "authorName": [
+    "PSU"
+  ]
 }
