@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 397839518f0e60947b9d5901dd17b6a5
+guid: e98f39029337f2c468b41a743c1a330a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7661330700858062213
-    second: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_0"
-  - first:
-      213: -5043239095769853714
-    second: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_1"
+      213: -2787962632336476263
+    second: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC7A5\uD130\uAC70\uB9AC_1_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_0"
+      name: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC7A5\uD130\uAC70\uB9AC_1_0"
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1191
-        height: 1276
+        width: 1917
+        height: 832
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -118,30 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b7a8f8ca15c7da590800000000000000
-      internalID: -7661330700858062213
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_1"
-      rect:
-        serializedVersion: 2
-        x: 897
-        y: 12
-        width: 245
-        height: 89
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee0964b33c0d20ab0800000000000000
-      internalID: -5043239095769853714
+      spriteID: 9977584d1ca2f49d0800000000000000
+      internalID: -2787962632336476263
       vertices: []
       indices: 
       edges: []
@@ -160,8 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_0": -7661330700858062213
-      "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC0AC\uC7A5\uB2D8_\uAC00\uAC8C_1": -5043239095769853714
+      "\uB9F5\uD0C0\uC77C_\uB8E8\uC2A4_\uC7A5\uD130\uAC70\uB9AC_1_0": -2787962632336476263
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

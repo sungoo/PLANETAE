@@ -46,6 +46,9 @@ TagManager:
   - name: Floor
     uniqueID: 1271898521
     locked: 0
+  - name: Decar
+    uniqueID: 3898967857
+    locked: 0
   - name: Wall
     uniqueID: 4007107729
     locked: 0
